@@ -1,0 +1,1 @@
+aqui van las implementaciones de los repositorios que acceden a los datos a traves de los servicios, siempre devuelve un modelo de dominio

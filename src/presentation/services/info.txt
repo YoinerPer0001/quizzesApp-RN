@@ -1,0 +1,7 @@
+aqui pueden ir las:
+1- gestion de permisos de los dispositivos
+2-Cambiar tema (dark/light).
+3-Cambiar idioma dinámicamente.
+4-utilidades que ayudan a la UI.
+
+Si está en presentation/services, casi siempre es algo que apoya la capa de UI (navegación, notificaciones, permisos, temas)

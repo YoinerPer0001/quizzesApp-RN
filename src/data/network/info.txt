@@ -1,0 +1,1 @@
+implementacion para http que s einjecta en el servicio para hacer las peticiones a la api (httpManager) (post, get, put...)

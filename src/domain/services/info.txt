@@ -1,0 +1,1 @@
+Aqui van las interfaces de los servicios (llamadas a apis y demas), estas interfaces son las que se inyectan en los repositorios para acceder a los datos ya sea localmente o la api.

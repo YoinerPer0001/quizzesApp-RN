@@ -1,0 +1,3 @@
+cada screen va en una carpeta, esa carpeta puede contener:
+1- una carpeta de componentes de esa view
+2- debe contener el viewModel
